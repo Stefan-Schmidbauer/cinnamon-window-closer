@@ -14,6 +14,11 @@ A Cinnamon desktop applet that lets you quickly close multiple windows from a vi
 - Click any card to **close that window** instantly
 - The overlay stays open so you can close multiple windows in a row
 - Cards turn red on hover to indicate which window will be closed
+- Card size **adapts to resolution and pixel density**, staying readable on HiDPI and 4K screens
+- With many windows open the grid **scrolls** instead of shrinking the cards — mouse wheel,
+  arrow keys, **Page Up/Down**, **Home/End** or **Space**
+- On **multi-monitor** setups the overlay opens on the monitor holding the panel, and the
+  backdrop dims every screen
 - Press **Esc** or click the dark background to dismiss the overlay
 
 ## Installation
