@@ -5,7 +5,7 @@
 
 A Cinnamon desktop applet that lets you quickly close multiple windows from a visual overview.
 
-![Window Closer](screenshot.png)
+![Window Closer](assets/screenshots/screenshot.png)
 
 ## Features
 
