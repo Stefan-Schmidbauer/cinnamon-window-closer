@@ -55,3 +55,5 @@ Then reload Cinnamon (**Alt+F2** > type `r` > Enter) and activate the applet:
 ## License
 
 MIT License © 2026 Stefan Schmidbauer — see [LICENSE](LICENSE) for details. Built with assistance from [Claude Code](https://claude.ai/claude-code).
+
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
